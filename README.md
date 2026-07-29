@@ -2,7 +2,7 @@
 
 创建于 2026-07-29
 
-AndroidSix 的个人主页仓库。站点通过 **GitHub Pages** 发布。
+AndroidSix 的个人主页仓库，展示 Chrome 扩展（性能管家、新新魔塔、经典魔塔等）。站点通过 **GitHub Pages** 发布。
 
 ## 在线访问
 
