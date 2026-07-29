@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AndroidSix — 遇到事情不能坐以待毙</title>
+  <meta name="description" content="AndroidSix 的个人主页：游戏工具、Cocos / Godot 开发与开源实验。" />
+  <meta name="theme-color" content="#0a3d32" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="logo" href="#top" aria-label="AndroidSix 首页">
+      <span class="logo-mark">A6</span>
+      <span class="logo-text">AndroidSix</span>
+    </a>
+    <nav class="nav">
+      <a href="#work">作品</a>
+      <a href="#about">关于</a>
+      <a class="nav-cta" href="https://github.com/AndroidSix" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="首页">
+      <div class="hero-copy">
+        <p class="brand-line" data-reveal>AndroidSix</p>
+        <h1 data-reveal data-delay="1">
+          把想法做成<br />能用的工具。
+        </h1>
+        <p class="lede" data-reveal data-delay="2">
+          遇到事情不能坐以待毙。专注游戏引擎工具链、可玩广告与开源实验。
+        </p>
+        <div class="hero-actions" data-reveal data-delay="3">
+          <a class="btn btn-primary" href="#work">看看作品</a>
+          <a class="btn btn-ghost" href="https://github.com/AndroidSix/AndroidSUP" target="_blank" rel="noopener">本仓库</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true" data-reveal data-delay="2">
+        <div class="device-stage">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="device">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <div class="scanline"></div>
+              <div class="code-row"><span></span><span></span><span></span></div>
+              <div class="code-row short"><span></span><span></span></div>
+              <div class="code-row"><span></span><span></span><span></span><span></span></div>
+              <div class="pulse-dot"></div>
+            </div>
+          </div>
+          <div class="float-chip chip-1">Cocos</div>
+          <div class="float-chip chip-2">Godot</div>
+          <div class="float-chip chip-3">Tools</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section work">
+      <div class="section-head">
+        <h2>精选项目</h2>
+        <p>从调试器到 MCP 插件，开源工具是日常主线。</p>
+      </div>
+      <ul class="project-list">
+        <li>
+          <a class="project" href="https://github.com/AndroidSix/ccc-devtools" target="_blank" rel="noopener">
+            <span class="project-index">01</span>
+            <div class="project-body">
+              <h3>ccc-devtools</h3>
+              <p>Cocos Creator 网页调试工具：运行时查看节点树、改属性、看缓存资源。</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://github.com/AndroidSix/cocos-pnp" target="_blank" rel="noopener">
+            <span class="project-index">02</span>
+            <div class="project-body">
+              <h3>cocos-pnp</h3>
+              <p>多渠道 Playable Ads（Facebook / Google / Unity / TikTok 等）一站式方案。</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://github.com/AndroidSix/godot-mcp" target="_blank" rel="noopener">
+            <span class="project-index">03</span>
+            <div class="project-body">
+              <h3>godot-mcp</h3>
+              <p>Godot 引擎 MCP 插件，常见操作与一键服务配置。</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://github.com/AndroidSix/icon-workshop" target="_blank" rel="noopener">
+            <span class="project-index">04</span>
+            <div class="project-body">
+              <h3>icon-workshop</h3>
+              <p>图标工场：一键生成各尺寸应用图标与启动图。</p>
+            </div>
+            <span class="project-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="about-grid">
+        <div>
+          <h2>关于</h2>
+          <p class="about-lead">
+            我是 <strong>AndroidSix</strong>，在中国做游戏相关工具与引擎周边。喜欢把调试、构建、素材流程里那些卡点拆掉。
+          </p>
+        </div>
+        <dl class="facts">
+          <div>
+            <dt>定位</dt>
+            <dd>游戏工具 / 引擎插件 / 开源实验</dd>
+          </div>
+          <div>
+            <dt>常写</dt>
+            <dd>Cocos Creator · Godot · 移动端工具链</dd>
+          </div>
+          <div>
+            <dt>态度</dt>
+            <dd>遇到事情不能坐以待毙</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section cta-band">
+      <h2>一起折腾点有用的东西</h2>
+      <p>仓库、Issue、PR 都欢迎。从这里跳到我的 GitHub。</p>
+      <a class="btn btn-primary" href="https://github.com/AndroidSix" target="_blank" rel="noopener">访问 GitHub</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> AndroidSix · 站点托管于
+      <a href="https://github.com/AndroidSix/AndroidSUP" target="_blank" rel="noopener">AndroidSUP</a>
+    </p>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+</html>
